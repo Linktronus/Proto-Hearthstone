@@ -1,8 +1,8 @@
 # Proto-Hearthstone
 Proto-Hearthstone is a 2D turn-based card battler game built with C++ and the SFML graphics library. This project was developed as an educational exercise in software architecture, with the purpose of exercising and applying the concepts Object-Oriented-Programming.
 
-Demo video:
-https://youtu.be/udOik_CNGbc
+#### Demo video:
+[![Proto-Hearthstone gameplay](https://img.youtube.com/vi/udOik_CNGbc/maxresdefault.jpg)](https://youtu.be/udOik_CNGbc)
 
 # Gameplay features
 - Different classes - the player can choose between different classes (currently Warlock and Hunter), each having a unique signature spell and a custom deck
@@ -24,3 +24,12 @@ https://youtu.be/udOik_CNGbc
 - State management - Tracking turns, object selections and game messages through a centralized `game` controller
 - STL containers - `std::unordered_map` is used for O(1) asset retrieval and `std::vector` is used for managing the many card pools in the game
 - Exception handling: Custom exception logic via `GameMessage` and other derived classes is used to transmit gameplay feedback (like "Not enough mana" and "Wrong target! Expected enemy") from deep logic to the UI
+
+# Tehnologies used
+- C++ - Core programming language
+- CMake - Cross-platform build system used to configure the project, manage dependencies and the compilation project
+- SFML 3.0 - Simple and Fast Multimedia Library used for rendering, window management and input management
+# How to download and run
+- Look for the latest release 
+- Download the .zip archive for your operating system
+- Extract the contents and run the executable
