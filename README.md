@@ -1,7 +1,7 @@
 # Proto-Hearthstone
 Proto-Hearthstone is a 2D turn-based card battler game built with C++ and the SFML graphics library. This project was developed as an educational exercise in software architecture, with the purpose of exercising and applying the concepts Object-Oriented-Programming.
 
-#### Demo video:
+## Demo video:
 [![Proto-Hearthstone gameplay](https://img.youtube.com/vi/udOik_CNGbc/maxresdefault.jpg)](https://youtu.be/udOik_CNGbc)
 
 # Gameplay features
